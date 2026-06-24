@@ -10,6 +10,7 @@ interface Subject {
   name_th: string;
   name_en: string;
   description: string;
+  reviews?: any[];
 }
 
 export default function HomePage() {
