@@ -9,6 +9,7 @@ interface ReviewModalProps {
   onClose: () => void;
   user: any;
   onSelectInstructor?: (instructorName: string) => void;
+  onReviewAdded?: () => void;
 }
 
 export default function ReviewModal({
